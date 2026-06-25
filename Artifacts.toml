@@ -1,160 +1,160 @@
 [[LibArchive]]
 arch = "aarch64"
-git-tree-sha1 = "a079e6e851c9217804082887a96b6a933be10457"
+git-tree-sha1 = "f6fe8e095578c2328f70b18901583f90bd6783bc"
 os = "macos"
 
     [[LibArchive.download]]
-    sha256 = "65d51dde09bce3686c80e470eba4cb5ba42fc296e77b529fca1498cea057bf45"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.aarch64-apple-darwin.tar.gz"
+    sha256 = "189faf26af16a7243e969e22bd6c7a6533ddd814e76282c3e2c3b3bd8f475928"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.aarch64-apple-darwin.tar.gz"
 [[LibArchive]]
 arch = "aarch64"
-git-tree-sha1 = "62786151170e7cb43a61e34f0ab827a863aaa3c5"
+git-tree-sha1 = "f7cc61f7bff9943150ac7c299f6fd59016161959"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "bcdde628aa48fad03032fa3e686182ca491ed7244eaaeb6fb334ef18e9ec2739"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "b05d54f8fbb57b48c7010d073b38dfd72fed75a13ed206cc2165ab81e84c2705"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.aarch64-linux-gnu.tar.gz"
 [[LibArchive]]
 arch = "aarch64"
-git-tree-sha1 = "4804c2901ae7ba6448fb273b29bc50969fa190a6"
+git-tree-sha1 = "d864371b3fddec86528e7003a045173577e6110e"
 libc = "musl"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "5d0826ba5711e4864ab188d49f92a1239bf2253c2249824842817ebe86acd6eb"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.aarch64-linux-musl.tar.gz"
+    sha256 = "5eebc24bf3c736ebd7506ae8ab7d549f8630a3608f97703b0c4f9193804fb2a9"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.aarch64-linux-musl.tar.gz"
 [[LibArchive]]
 arch = "aarch64"
-git-tree-sha1 = "76018b0998b270eae2887d31422d8c8a083da11b"
+git-tree-sha1 = "b18a4973bb1fbc60a22a2bc303debbec53f852fc"
 os = "freebsd"
 
     [[LibArchive.download]]
-    sha256 = "2187f1a80c962f9f2cabd694c30e39a6f20a8e5305af2cc14b9f33082816ad76"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "4be6d4b21a7a62741b43b1773e9861357ebfb73ce0337f6036beec16b89a3d9b"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.aarch64-unknown-freebsd.tar.gz"
 [[LibArchive]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "7cec22a5f0aa7de9cd102c8f382007c28ea21f1d"
+git-tree-sha1 = "1556731ae628730a215df6f6b95bc92656e953b9"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "89613dd6f1087239a56af8ecce226243db867bd79f7c9a926133c68e4f9c037f"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "660d7d895385e5100a5bdbb304b2fc433d91cf5950ad09a54a5f2de387f665bb"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.armv6l-linux-gnueabihf.tar.gz"
 [[LibArchive]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "48330bac989b473ea667eae63cab826dfd94a270"
+git-tree-sha1 = "2a9feaf5172c61c35007c7dc3113e83213e54bfe"
 libc = "musl"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "c028ce332eef33b8254579e4a2c31cb2c0e55538e793849d9f6b7af9f985b568"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "6c8c02c94eca575f697f3013c77e9aec60180fbb6985ad2adb02123cefee8691"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.armv6l-linux-musleabihf.tar.gz"
 [[LibArchive]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a1621ced7939247ef93622450c737df43436d90a"
+git-tree-sha1 = "7ed5ccb772363c93586180b19e2bc3d82a5bb0b1"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "c550fa971ecb9be6237fabd659fc55daa5a7580a3c2ed9e67134b7e91b22d8e4"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "d53ba2ffdfe4b6fe3b74905e983430f75fb6479aaed98c733376379821fc3298"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.armv7l-linux-gnueabihf.tar.gz"
 [[LibArchive]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "98aefeff2fb0136fa65ee134e76dee09e27e5797"
+git-tree-sha1 = "c9a2e0d35db78495b99b1c44b35d565244c9cd21"
 libc = "musl"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "13630c2ea591a3d4c6cf4aae6e521805c736d3a642b25c54f1bb4b37eb8468b1"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "29aafa5a82e752692b599ce43771b237d9d447d7b271e04f5e9631a0e057a5cc"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.armv7l-linux-musleabihf.tar.gz"
 [[LibArchive]]
 arch = "i686"
-git-tree-sha1 = "72b282a2a9500d16fe9d0ba980bcc7b76a9d6307"
+git-tree-sha1 = "1739cd3a2b3b97e21bd8768e4e208d69389d2164"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "3405796fb003d7d74a172476427556dcf3884acc1bcce4a2c0f6a7932333766f"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.i686-linux-gnu.tar.gz"
+    sha256 = "773ca3b2fbd5b35539df492dd8948d3c40bfc2ad1ab9927ab8d9a8bfbbfed368"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.i686-linux-gnu.tar.gz"
 [[LibArchive]]
 arch = "i686"
-git-tree-sha1 = "5b4177245aee545b76f35a0dc925d7fdf4bce9d4"
+git-tree-sha1 = "321802b759278fc52d90370085cd6cc1fe005004"
 libc = "musl"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "74e9ac212d076c72826537bb3d29c58f8d5b222917994ab40ba0f648ca337ddb"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.i686-linux-musl.tar.gz"
+    sha256 = "3d097523bde8b234b113238335f1a970a34c05b04b78df1b15ee908cdc5d1550"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.i686-linux-musl.tar.gz"
 [[LibArchive]]
 arch = "i686"
-git-tree-sha1 = "317317b98f2769f5c6a5346d0d1c39ff8b485f43"
+git-tree-sha1 = "b8f0a2aa7de8f06130412054c9d1bc1e07f4b3fa"
 os = "windows"
 
     [[LibArchive.download]]
-    sha256 = "8e8bfa2ca515985d2e9ddbb6bf3a320b787250e8de7f7a1c4aed8c007f013fbe"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.i686-w64-mingw32.tar.gz"
+    sha256 = "bf385e4c856daae7a1e7fa64496f5f37025ba48c218313f179f7523c4e8e04c8"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.i686-w64-mingw32.tar.gz"
 [[LibArchive]]
 arch = "powerpc64le"
-git-tree-sha1 = "a79ac663657c9a91e88cb9428651e9aa00137428"
+git-tree-sha1 = "2ffd04c23e81ccd2d0fb9bb4b8bb0b55f9dac522"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "8a1d4d77be2851b7e7856b907feb628ee5df5a113dbb4ce857adf1fa04ba9817"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "bf017bc0afe5b8b0658bf7e5a335e0f4659cf9b37132825160084c6ed0e94bd6"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.powerpc64le-linux-gnu.tar.gz"
 [[LibArchive]]
 arch = "riscv64"
-git-tree-sha1 = "c2e7300ff3f48461ffe454b707c11574df39ca6a"
+git-tree-sha1 = "8f31b7def49c86ce88eed97bc8101d79e45c69e3"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "09069f17a4f32a43a66849ae320de954f292d983a94ee0ec3f84d95a8b158579"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.riscv64-linux-gnu.tar.gz"
+    sha256 = "dd89c53f07aae8bc7fd3e1bdcfcabc8ef67e87639daaf16f626243f6b0f9b3a9"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.riscv64-linux-gnu.tar.gz"
 [[LibArchive]]
 arch = "x86_64"
-git-tree-sha1 = "57de8f1bff6b2fe8729e7f3225e2e83299fac1d9"
+git-tree-sha1 = "f5943e15d0aae6f4c0f216bef647b9a8961256a2"
 os = "macos"
 
     [[LibArchive.download]]
-    sha256 = "143b8909fd8132f71421a452626127a9a28d876de08a336bada764093b109da4"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.x86_64-apple-darwin.tar.gz"
+    sha256 = "d50d7881b1261bd3dd723670fed49c5354be48cc202519e26d4c26f4deca9887"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.x86_64-apple-darwin.tar.gz"
 [[LibArchive]]
 arch = "x86_64"
-git-tree-sha1 = "9970b4e162b90ebd3994f5b03c7370698ba6326f"
+git-tree-sha1 = "7e975348306e9b55b8988dba8f3b3289b0ead47b"
 libc = "glibc"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "aec9a2bcfa824e57c7715bef8d4ad36a1a5b32af6bc9ec2271357dc2437be1d7"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "d4b00568c34016f72e3d944bef9c17ffd2941aafaea65c0f9de4a62e52500070"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.x86_64-linux-gnu.tar.gz"
 [[LibArchive]]
 arch = "x86_64"
-git-tree-sha1 = "b2d3f299955d14d755ddf02e62e75f77c5be9d6b"
+git-tree-sha1 = "2fdae276125d497d7683a9fd9ee4d9a67ae1bab0"
 libc = "musl"
 os = "linux"
 
     [[LibArchive.download]]
-    sha256 = "92278db786ba8c9fa2ba3a8165d9e98443db03e27c5592fc49ef447e476a698e"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.x86_64-linux-musl.tar.gz"
+    sha256 = "5b70c2b2f9e8c726720aeb3c8b7e64b101ca2810156ba41de1be0e23335805a5"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.x86_64-linux-musl.tar.gz"
 [[LibArchive]]
 arch = "x86_64"
-git-tree-sha1 = "0edc967c1b69813fc0c770cfd0df7365a16a35e9"
+git-tree-sha1 = "4193d7331f13a1afeb41ad2578383f52081a4f21"
 os = "freebsd"
 
     [[LibArchive.download]]
-    sha256 = "a19f10548f02837dcd906537124303d80ceff5f1e4fe0b1aec25295582b13441"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "9ab752d1121c72b554a21b8a7be4f261cf33475f6db7e826dc8293eccdf8c017"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.x86_64-unknown-freebsd.tar.gz"
 [[LibArchive]]
 arch = "x86_64"
-git-tree-sha1 = "cbf9ebbcb79353b5cc1a5bc7190e2a596330b4db"
+git-tree-sha1 = "2e8747a32be938630b2c82a1a375284090455db3"
 os = "windows"
 
     [[LibArchive.download]]
-    sha256 = "9f4bec3c2d47f65c66a094f3739cbcb11aab5921a474a558ae9b7cb02caf20c6"
-    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.7+0/LibArchive.v3.8.7.x86_64-w64-mingw32.tar.gz"
+    sha256 = "f75250f48ad4459b975a28f80638b9ff7bc8e941bffe79af36fab5fa98a1197f"
+    url = "https://github.com/JuliaBinaryWrappers/LibArchive_jll.jl/releases/download/LibArchive-v3.8.8+0/LibArchive.v3.8.8.x86_64-w64-mingw32.tar.gz"
