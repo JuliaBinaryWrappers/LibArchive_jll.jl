@@ -1,4 +1,4 @@
-version = "3.8.11+0"
+version = "3.8.12+0"
 name = "LibArchive_jll"
 uuid = "1e303b3e-d4db-56ce-88c4-91e52606a1a8"
 
@@ -19,7 +19,9 @@ Bzip2_jll = "6e34b625-4abd-537c-b88f-471c36dfa7a0"
 
 [compat]
 OpenSSL_jll = "3.0.16"
+Libiconv_jll = "1.18.0"
 Expat_jll = "2.6.5"
+Attr_jll = "2.5.3"
 XZ_jll = "5.8.4"
 Lz4_jll = "1.10.1"
 Libdl = "< 0.0.1, 1"
@@ -28,4 +30,5 @@ Zlib_jll = "1.2.12"
 Zstd_jll = "1.5.7"
 Artifacts = "< 0.0.1, 1"
 julia = "1.6"
+acl_jll = "2.3.3"
 Bzip2_jll = "1.0.9"
